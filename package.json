@@ -1,0 +1,26 @@
+{
+  "type": "module",
+  "scripts": {
+    "start": "cross-env NODE_ENV=production node backend/app.js",
+    "dev": "cross-env NODE_ENV=development nodemon backend/app.js",
+    "build": "npm --prefix frontend run build"
+  },
+  "dependencies": {
+    "cloudinary": "^1.41.3",
+    "compression": "^1.8.1",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.4",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.2.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.1.6",
+    "multer": "^1.4.5-lts.1",
+    "multer-storage-cloudinary": "^4.0.0"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0",
+    "nodemon": "^3.1.11"
+  }
+}

@@ -1,0 +1,6 @@
+.env.development
+.env.production
+frontend/.env.development
+Api_Manual.md
+README.md
+.git
